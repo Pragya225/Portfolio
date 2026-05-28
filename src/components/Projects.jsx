@@ -1,19 +1,4 @@
 import React, { useState, useEffect, useCallback } from 'react'
-// ─────────────────────────────────────────────────────────────────
-//  HOW TO ADD SCREENSHOTS
-//  ─────────────────────────────────────────────────────────────────
-//  Each project has a `gallery` array. Every item = one slide.
-//  Set `src` to your image path, `caption` to what it shows.
-//
-//  Recommended image size: 1280×720px (16:9), .webp or .png
-//  Place files in:  src/assets/projects/
-//
-//  Example (uncomment and edit):
-//    src: new URL('../assets/projects/medscan-upload.webp', import.meta.url).href,
-//
-//  While src is null → placeholder tile shows on card + lightbox shows
-//  a "screenshot coming soon" screen.
-// ─────────────────────────────────────────────────────────────────
 
 const PROJECTS = [
   {
@@ -42,7 +27,7 @@ const PROJECTS = [
       { src: new URL("../assets/medscanimg2.png", import.meta.url).href, caption: 'eye disease diagnosis' },
       // SLIDE 3 – the PDF report or chatbot
       { src: new URL("../assets/medscanimg3.png", import.meta.url).href, caption: 'skin disease diagnosis' },
-      {src: new URL("../assets/medscanimg4.png", import.meta.url).href, caption: 'AI chatbot for user queries and explanations' },
+      {src: new URL("../assets/medscanimg4.png", import.meta.url).href, caption: 'AI Medical chatbot' },
     ],
     links: { github: 'https://github.com/Pragya225/MEDSCAN', live: null },
   },
@@ -67,11 +52,11 @@ const PROJECTS = [
     stack: ['Python', 'TensorFlow', 'CNNs', 'Streamlit', 'Hugging Face', 'NumPy'],
     gallery: [
       // SLIDE 1 – Mel-spectrogram visualisation
-      { src: new URL("../assets/music1.png", import.meta.url).href, caption: 'Mel-spectrogram feature extraction from raw audio input' },
+      { src: new URL("../assets/music1.png", import.meta.url).href, caption: 'Streamlit interface for uploading audio samples and running instrument classification' },
       // SLIDE 2 – Streamlit app prediction UI
-      { src: new URL("../assets/music2.png", import.meta.url).href, caption: 'Streamlit app — predicted instrument class with confidence breakdown' },
+      { src: new URL("../assets/music2.png", import.meta.url).href, caption: 'Predicted instrument class with confidence score distribution across categories' },
       // SLIDE 3 – training accuracy / confusion matrix
-      { src: new URL("../assets/music3.png", import.meta.url).href, caption: 'Training accuracy curve & confusion matrix (96% val accuracy)' },
+      { src: new URL("../assets/music3.png", import.meta.url).href, caption: 'Mel-spectrogram and waveform visualizations with downloadable prediction outputs' },
     ],
     links: { github: 'https://github.com/Pragya225/Instrunet-AI', live: 'https://instrunet-ai-5kzjmzgibp4qgfsphwjhre.streamlit.app/' },
   },
@@ -98,13 +83,13 @@ const PROJECTS = [
       // SLIDE 1 – paste YouTube URL input screen
       { src: new URL("../assets/video1.png", import.meta.url).href, caption: 'Input screen — paste any YouTube URL to begin processing' },
       // SLIDE 2 – generated structured summary
-      { src: new URL("../assets/video2.png", import.meta.url).href, caption: 'LLM-generated structured summary with key timestamps' },
+      { src: new URL("../assets/video2.png", import.meta.url).href, caption: 'Generatd summary with key takeaways' },
       // SLIDE 3 – auto-generated quiz
-      { src: new URL("../assets/video3.png", import.meta.url).href, caption: 'Auto-generated quiz with multiple-choice questions for knowledge check' },
+      { src: new URL("../assets/video3.png", import.meta.url).href, caption: 'Generated video transcript with timestamp-based content extraction' },
       // SLIDE 4 – frame extraction preview
-      { src: new URL("../assets/video4.png", import.meta.url).href, caption: 'Extracted key frames and video analysis preview' },
+      { src: new URL("../assets/video4.png", import.meta.url).href, caption: 'Interactive quiz generation in learning mode for concept reinforcement' },
       // SLIDE 5 – summary export / results
-      { src: new URL("../assets/video5.png", import.meta.url).href, caption: 'Final summary and quiz result screen' },
+      { src: new URL("../assets/video5.png", import.meta.url).href, caption: 'Assessment-based quiz interface in test mode with evaluation workflow' },
     ],
     links: { github: 'https://github.com/Pragya225/AI_Video_Summarizer_Quiz_Generator', live: null },
   },
@@ -129,13 +114,13 @@ const PROJECTS = [
     stack: ['React', 'JavaScript', 'Axios', 'HTML', 'CSS'],
     gallery: [
       // SLIDE 1 – main dashboard with chart
-      { src: new URL("../assets/expense1.png", import.meta.url).href, caption: 'Dashboard — income vs. expense breakdown with category chart' },
+      { src: new URL("../assets/expense1.png", import.meta.url).href, caption: 'Financial dashboard displaying total balance, income, expenses, savings rate, and recent transactions' },
       // SLIDE 2 – add expense form
-      { src: new URL("../assets/expense2.png", import.meta.url).href, caption: 'Add transaction form with custom category selector' },
+      { src: new URL("../assets/expense2.png", import.meta.url).href, caption: 'Transaction management interface with sorting, filtering, add, edit, and delete operations' },
       // SLIDE 3 – transaction history list
-      { src: new URL("../assets/expense3.png", import.meta.url).href, caption: 'Transaction history with filter and delete controls' },
+      { src: new URL("../assets/expense3.png", import.meta.url).href, caption: 'Expense analytics dashboard with interactive charts and spending insights' },
       // SLIDE 4 – category and budget overview
-      { src: new URL("../assets/expense4.png", import.meta.url).href, caption: 'Category settings and budget summary view' },
+      { src: new URL("../assets/expense4.png", import.meta.url).href, caption: 'Budget planning interface with category-wise spending and monthly budget tracking' },
     ],
     links: { github: 'https://github.com/Pragya225/ExpenseTracker', live: null },
   },
